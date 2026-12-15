@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="assets/profile-header.png"
+    width="100%"
+    alt="byteworks-dev profile banner"
+  />
+</p>
 # Hi, I'm a Full-Stack Developer 👋
 
 I build practical web applications, backend systems and integrations with a focus on maintainable software and real-world business requirements.
