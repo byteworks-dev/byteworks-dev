@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="assets/profile-header.png"
+    src="./targeted-image.jpg"
     width="100%"
     alt="byteworks-dev profile banner"
   />
